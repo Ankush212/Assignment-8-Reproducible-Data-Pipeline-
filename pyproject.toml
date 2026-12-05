@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "reproducible-data-pipeline"
+version = "1.0.0"
+description = "A reproducible multi-container data pipeline"
+authors = ["Ankush Yadav <ankushay2123@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.12,<3.13"
+psycopg2-binary = "2.9.10"
+redis = "5.2.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
