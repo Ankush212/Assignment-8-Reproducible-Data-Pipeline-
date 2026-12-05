@@ -76,7 +76,7 @@ poetry show --tree
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/Ankush212/Assignment-8-Reproducible-Data-Pipeline-.git
 cd Assignment8_Reproducibility
 ```
 
